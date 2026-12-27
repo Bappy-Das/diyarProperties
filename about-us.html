@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — Diyar Properties</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      /** @type {import('tailwindcss').Config} */
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              gold: "#C59B38",
+              "gold-soft": "#FFEFD4",
+              "gold-text": "#795900",
+              success: "#15803D",
+              "on-success": "#FFFFFF",
+              "success-soft": "#DCFCE7",
+              warning: "#B45309",
+              "on-warning": "#FFFFFF",
+              "warning-soft": "#FEF3C7",
+              "light-primary": "#0F2342",
+              "light-on-primary": "#FFFFFF",
+              "light-primary-container": "#1E3050",
+              "light-on-primary-container": "#D7E3FF",
+              "light-secondary": "#795900",
+              "light-on-secondary": "#FFFFFF",
+              "light-secondary-container": "#FFEFD4",
+              "light-on-secondary-container": "#3F2E00",
+              "light-error": "#BA1A1A",
+              "light-on-error": "#FFFFFF",
+              "light-error-container": "#FFDAD6",
+              "light-on-error-container": "#93000A",
+              "light-background": "#F8F9FB",
+              "light-on-background": "#191C1E",
+              "light-surface": "#FFFFFF",
+              "light-surface-dim": "#F2F4F6",
+              "light-surface-container-lowest": "#FFFFFF",
+              "light-surface-container-low": "#F8F9FB",
+              "light-surface-container": "#F0F1F3",
+              "light-surface-container-high": "#E7E8EA",
+              "light-surface-container-highest": "#E1E2E4",
+              "light-on-surface": "#191C1E",
+              "light-on-surface-variant": "#44474E",
+              "light-outline": "#75777F",
+              "light-outline-variant": "#E1E2E4",
+              "light-inverse-surface": "#0F2342",
+              "light-inverse-on-surface": "#FFFFFF",
+              "dark-primary": "#B4C7EE",
+              "dark-on-primary": "#0F2342",
+              "dark-primary-container": "#1E3050",
+              "dark-on-primary-container": "#D7E3FF",
+              "dark-secondary": "#EEC059",
+              "dark-on-secondary": "#3F2E00",
+              "dark-secondary-container": "#5B4300",
+              "dark-on-secondary-container": "#FFEFD4",
+              "dark-error": "#FFB4AB",
+              "dark-on-error": "#690005",
+              "dark-error-container": "#93000A",
+              "dark-on-error-container": "#FFDAD6",
+              "dark-background": "#0C0F14",
+              "dark-on-background": "#E1E2E4",
+              "dark-surface": "#131720",
+              "dark-surface-dim": "#0C0F14",
+              "dark-surface-container-lowest": "#0C0F14",
+              "dark-surface-container-low": "#191C24",
+              "dark-surface-container": "#1E222B",
+              "dark-surface-container-high": "#282C36",
+              "dark-surface-container-highest": "#323742",
+              "dark-on-surface": "#E1E2E4",
+              "dark-on-surface-variant": "#C5C6CF",
+              "dark-outline": "#8E9098",
+              "dark-outline-variant": "#2E323D",
+              "dark-inverse-surface": "#E1E2E4",
+              "dark-inverse-on-surface": "#191C1E",
+            },
+            borderRadius: {
+              sm: "6px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "24px",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              section: "48px",
+              "page-margin": "24px",
+            },
+            fontFamily: {
+              display: ['"Inter"', "sans-serif"],
+              headline: ['"Inter"', "sans-serif"],
+              title: ['"Inter"', "sans-serif"],
+              body: ['"Inter"', "sans-serif"],
+              label: ['"Inter"', "sans-serif"],
+              mono: ['"JetBrains Mono"', "monospace"],
+            },
+            fontSize: {
+              "display-lg": ["44px", { lineHeight: "52px", letterSpacing: "-0.75px", fontWeight: "700" }],
+              "display-lg-mobile": ["30px", { lineHeight: "38px", letterSpacing: "-0.5px", fontWeight: "700" }],
+              "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.5px", fontWeight: "700" }],
+              "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.25px", fontWeight: "600" }],
+              "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "-0.2px", fontWeight: "600" }],
+              "title-lg": ["18px", { lineHeight: "26px", letterSpacing: "-0.1px", fontWeight: "600" }],
+              "title-md": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "600" }],
+              "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "400" }],
+              "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0px", fontWeight: "400" }],
+              "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0px", fontWeight: "600" }],
+              "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.2px", fontWeight: "600" }],
+              "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.25px", fontWeight: "500" }],
+              "mono-sm": ["12px", { lineHeight: "16px", letterSpacing: "0px", fontWeight: "500" }],
+            },
+            transitionDuration: {
+              "state-change": "150ms",
+              "surface-enter": "220ms",
+              "surface-exit": "150ms",
+            },
+            transitionDelay: {
+              "state-change": "0ms",
+              "surface-enter": "0ms",
+              "surface-exit": "0ms",
+            },
+            transitionTimingFunction: {
+              "state-change": "ease-out",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+              "surface-exit": "cubic-bezier(0.3, 0, 1, 1)",
+            },
+          },
+        },
+      };
+      if (typeof module !== "undefined") module.exports = globalThis.tailwind.config;
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined,
+      .material-symbols-rounded,
+      .material-symbols-sharp,
+      .material-icons {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+      }
+      [hidden] {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body class="bg-light-background text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0">
+          <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#0F2342"></rect>
+            <path d="M8 23V13.5L16 7.5L24 13.5V23H19V17H13V23H8Z" fill="#FFFFFF"></path>
+            <rect x="14" y="12" width="4" height="2.5" rx="0.5" fill="#C59B38"></rect>
+          </svg>
+          <span class="font-headline text-title-lg text-light-primary tracking-tight" data-design-text-token="title-lg"
+            >Diyar</span
+          >
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-lg ml-auto" aria-label="Main navigation">
+          <a
+            href="property-search-results.html"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+            data-design-text-token="label-lg"
+            >Properties</a
+          >
+          <a
+            href="about-us.html"
+            class="font-label text-label-lg text-light-primary border-b-2 border-gold py-1"
+            data-design-text-token="label-lg"
+            >About Us</a
+          >
+          <a
+            href="contact-us.html"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+            data-design-text-token="label-lg"
+            >Contact Us</a
+          >
+        </nav>
+
+        <div class="flex md:hidden items-center gap-gutter-sm">
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Open menu"
+            class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-on-surface"
+          >
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div
+        id="mobile-menu"
+        hidden
+        class="md:hidden border-t border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md"
+      >
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="property-search-results.html" class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant"
+            >Properties</a
+          >
+          <a href="about-us.html" class="py-gutter-xs font-label text-label-lg text-light-primary">About Us</a>
+          <a href="contact-us.html" class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant">Contact Us</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section">
+      <section class="w-full py-section text-center">
+        <div class="w-14 h-14 mx-auto mb-gutter-md rounded-full bg-gold-soft flex items-center justify-center">
+          <span class="material-symbols-outlined text-[28px] text-gold-text" aria-hidden="true">info</span>
+        </div>
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-surface-container text-light-primary font-label text-label-sm mb-gutter-sm">
+          About Us
+        </span>
+        <h1 class="font-headline text-headline-lg text-light-primary mb-gutter-sm" data-design-text-token="headline-lg">
+          Content update soon
+        </h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant max-w-2xl mx-auto mb-gutter-xl">
+          We are currently preparing our company story, mission, and verified agency network details. Please check back soon.
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-gutter-sm">
+          <a
+            href="index.html"
+            class="inline-flex items-center justify-center gap-1.5 px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg transition-colors"
+          >
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">home</span>
+            <span>Back to Home</span>
+          </a>
+          <a
+            href="property-search-results.html"
+            class="inline-flex items-center justify-center gap-1.5 px-gutter-lg py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:border-gold font-label text-label-lg transition-colors"
+          >
+            <span>Browse Properties</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t-2 border-gold/70">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-white/10">
+          <!-- Brand Column -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="inline-flex items-center gap-gutter-sm w-fit">
+              <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#1E3050"></rect>
+                <path d="M8 23V13.5L16 7.5L24 13.5V23H19V17H13V23H8Z" fill="#FFFFFF"></path>
+                <rect x="14" y="12" width="4" height="2.5" rx="0.5" fill="#C59B38"></rect>
+              </svg>
+              <span class="font-headline text-title-lg text-light-on-primary tracking-tight">Diyar Properties</span>
+              <span class="px-2 py-0.5 rounded-full bg-gold text-light-primary font-label text-label-sm">Qatar</span>
+            </a>
+            <p class="font-body text-body-md text-light-on-primary-container leading-relaxed max-w-sm">
+              Qatar’s trusted residential and commercial real estate marketplace connecting buyers, tenants, and verified agencies
+              across Doha and Lusail.
+            </p>
+            <div class="inline-flex items-center gap-1.5 text-gold-soft font-label text-label-sm">
+              <span class="material-symbols-outlined text-[16px] text-gold" aria-hidden="true">verified</span>
+              <span>Licensed &amp; Verified Agency Network</span>
+            </div>
+          </div>
+
+          <!-- Explore Column -->
+          <div class="lg:col-span-2">
+            <h3 class="font-label text-label-lg text-light-on-primary mb-gutter-md">Explore</h3>
+            <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-primary-container">
+              <li><a href="index.html" class="hover:text-gold transition-colors">Home</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Browse Properties</a></li>
+              <li><a href="property-details.html" class="hover:text-gold transition-colors">Featured Listing</a></li>
+              <li><a href="about-us.html" class="hover:text-gold transition-colors">About Us</a></li>
+              <li><a href="contact-us.html" class="hover:text-gold transition-colors">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Popular Areas Column -->
+          <div class="lg:col-span-3">
+            <h3 class="font-label text-label-lg text-light-on-primary mb-gutter-md">Popular Areas</h3>
+            <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-2.5 font-body text-body-md text-light-on-primary-container">
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">The Pearl</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Lusail City</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">West Bay</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Al Waab</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Al Sadd</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Msheireb</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Column -->
+          <div id="contact" class="lg:col-span-3">
+            <h3 class="font-label text-label-lg text-light-on-primary mb-gutter-md">Contact Us</h3>
+            <ul class="flex flex-col gap-3 font-body text-body-md text-light-on-primary-container">
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+                <span>West Bay Tower District, Doha, Qatar</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0" aria-hidden="true">call</span>
+                <a href="tel:+97444001234" class="hover:text-gold transition-colors tabular-nums">+974 4400 1234</a>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0" aria-hidden="true">mail</span>
+                <a href="mailto:hello@diyarproperties.qa" class="hover:text-gold transition-colors">hello@diyarproperties.qa</a>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0" aria-hidden="true">schedule</span>
+                <span>Sun – Thu: 9:00 AM – 6:00 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-label-sm text-light-on-primary-container">
+          <p>&copy; 2026 Diyar Properties Qatar. All rights reserved.</p>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="#privacy" class="hover:text-gold transition-colors">Privacy Policy</a>
+            <span class="text-white/25" aria-hidden="true">|</span>
+            <a href="#terms" class="hover:text-gold transition-colors">Terms of Service</a>
+            <span class="text-white/25" aria-hidden="true">|</span>
+            <a href="contact-us.html" class="hover:text-gold transition-colors">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var menuBtn = document.getElementById("mobile-menu-btn");
+        var mobileMenu = document.getElementById("mobile-menu");
+        if (menuBtn && mobileMenu) {
+          menuBtn.addEventListener("click", function () {
+            mobileMenu.hidden = !mobileMenu.hidden;
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

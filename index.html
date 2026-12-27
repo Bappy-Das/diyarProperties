@@ -1,0 +1,1852 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diyar Properties — Find Your Next Property in Qatar</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      /** @type {import('tailwindcss').Config} */
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              gold: "#C59B38",
+              "gold-soft": "#FFEFD4",
+              "gold-text": "#795900",
+              success: "#15803D",
+              "on-success": "#FFFFFF",
+              "success-soft": "#DCFCE7",
+              warning: "#B45309",
+              "on-warning": "#FFFFFF",
+              "warning-soft": "#FEF3C7",
+              "light-primary": "#0F2342",
+              "light-on-primary": "#FFFFFF",
+              "light-primary-container": "#1E3050",
+              "light-on-primary-container": "#D7E3FF",
+              "light-secondary": "#795900",
+              "light-on-secondary": "#FFFFFF",
+              "light-secondary-container": "#FFEFD4",
+              "light-on-secondary-container": "#3F2E00",
+              "light-error": "#BA1A1A",
+              "light-on-error": "#FFFFFF",
+              "light-error-container": "#FFDAD6",
+              "light-on-error-container": "#93000A",
+              "light-background": "#F8F9FB",
+              "light-on-background": "#191C1E",
+              "light-surface": "#FFFFFF",
+              "light-surface-dim": "#F2F4F6",
+              "light-surface-container-lowest": "#FFFFFF",
+              "light-surface-container-low": "#F8F9FB",
+              "light-surface-container": "#F0F1F3",
+              "light-surface-container-high": "#E7E8EA",
+              "light-surface-container-highest": "#E1E2E4",
+              "light-on-surface": "#191C1E",
+              "light-on-surface-variant": "#44474E",
+              "light-outline": "#75777F",
+              "light-outline-variant": "#E1E2E4",
+              "light-inverse-surface": "#0F2342",
+              "light-inverse-on-surface": "#FFFFFF",
+              "dark-primary": "#B4C7EE",
+              "dark-on-primary": "#0F2342",
+              "dark-primary-container": "#1E3050",
+              "dark-on-primary-container": "#D7E3FF",
+              "dark-secondary": "#EEC059",
+              "dark-on-secondary": "#3F2E00",
+              "dark-secondary-container": "#5B4300",
+              "dark-on-secondary-container": "#FFEFD4",
+              "dark-error": "#FFB4AB",
+              "dark-on-error": "#690005",
+              "dark-error-container": "#93000A",
+              "dark-on-error-container": "#FFDAD6",
+              "dark-background": "#0C0F14",
+              "dark-on-background": "#E1E2E4",
+              "dark-surface": "#131720",
+              "dark-surface-dim": "#0C0F14",
+              "dark-surface-container-lowest": "#0C0F14",
+              "dark-surface-container-low": "#191C24",
+              "dark-surface-container": "#1E222B",
+              "dark-surface-container-high": "#282C36",
+              "dark-surface-container-highest": "#323742",
+              "dark-on-surface": "#E1E2E4",
+              "dark-on-surface-variant": "#C5C6CF",
+              "dark-outline": "#8E9098",
+              "dark-outline-variant": "#2E323D",
+              "dark-inverse-surface": "#E1E2E4",
+              "dark-inverse-on-surface": "#191C1E",
+            },
+            borderRadius: {
+              sm: "6px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "24px",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              section: "48px",
+              "page-margin": "24px",
+            },
+            fontFamily: {
+              display: ['"Inter"', "sans-serif"],
+              headline: ['"Inter"', "sans-serif"],
+              title: ['"Inter"', "sans-serif"],
+              body: ['"Inter"', "sans-serif"],
+              label: ['"Inter"', "sans-serif"],
+              mono: ['"JetBrains Mono"', "monospace"],
+            },
+            fontSize: {
+              "display-lg": ["44px", { lineHeight: "52px", letterSpacing: "-0.75px", fontWeight: "700" }],
+              "display-lg-mobile": ["30px", { lineHeight: "38px", letterSpacing: "-0.5px", fontWeight: "700" }],
+              "headline-lg": ["32px", { lineHeight: "40px", letterSpacing: "-0.5px", fontWeight: "700" }],
+              "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.25px", fontWeight: "600" }],
+              "headline-sm": ["20px", { lineHeight: "28px", letterSpacing: "-0.2px", fontWeight: "600" }],
+              "title-lg": ["18px", { lineHeight: "26px", letterSpacing: "-0.1px", fontWeight: "600" }],
+              "title-md": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "600" }],
+              "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "400" }],
+              "body-md": ["14px", { lineHeight: "20px", letterSpacing: "0px", fontWeight: "400" }],
+              "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0px", fontWeight: "600" }],
+              "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.2px", fontWeight: "600" }],
+              "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.25px", fontWeight: "500" }],
+              "mono-sm": ["12px", { lineHeight: "16px", letterSpacing: "0px", fontWeight: "500" }],
+            },
+            transitionDuration: {
+              "state-change": "150ms",
+              "surface-enter": "220ms",
+              "surface-exit": "150ms",
+            },
+            transitionDelay: {
+              "state-change": "0ms",
+              "surface-enter": "0ms",
+              "surface-exit": "0ms",
+            },
+            transitionTimingFunction: {
+              "state-change": "ease-out",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+              "surface-exit": "cubic-bezier(0.3, 0, 1, 1)",
+            },
+          },
+        },
+      };
+      if (typeof module !== "undefined") module.exports = globalThis.tailwind.config;
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined,
+      .material-symbols-rounded,
+      .material-symbols-sharp,
+      .material-icons {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      .hero-slide img {
+        transform: scale(1.01);
+        transition: transform 6.5s ease-out;
+        will-change: transform;
+      }
+      .hero-slide.is-active img {
+        transform: scale(1.06);
+      }
+      .hero-text-shadow {
+        text-shadow: 0 2px 18px rgba(9, 22, 43, 0.55), 0 1px 4px rgba(9, 22, 43, 0.4);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-slide img,
+        .hero-slide.is-active img {
+          transform: none !important;
+          transition: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="bg-light-background text-light-on-surface font-body antialiased min-h-[1024px] flex flex-col"
+    data-stitch-vh="min-h-[1024px]===min-h-screen"
+  >
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0">
+          <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#0F2342"></rect>
+            <path d="M8 23V13.5L16 7.5L24 13.5V23H19V17H13V23H8Z" fill="#FFFFFF"></path>
+            <rect x="14" y="12" width="4" height="2.5" rx="0.5" fill="#C59B38"></rect>
+          </svg>
+          <span class="font-headline text-title-lg text-light-primary tracking-tight" data-design-text-token="title-lg"
+            >Diyar</span
+          >
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-lg ml-auto" aria-label="Main navigation">
+          <a
+            href="property-search-results.html"
+            class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change"
+            data-design-text-token="label-lg"
+            >Properties</a
+          >
+          <a
+            href="about-us.html"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+            data-design-text-token="label-lg"
+            >About Us</a
+          >
+          <a
+            href="contact-us.html"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change"
+            data-design-text-token="label-lg"
+            >Contact Us</a
+          >
+        </nav>
+
+        <div class="flex md:hidden items-center gap-gutter-sm">
+          <!-- <a
+            href="../post-property/PostProperty.html"
+            data-component-id="button-primary"
+            data-component-type="button"
+            data-component-variant="primary"
+            class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm min-h-[40px] rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change"
+          >
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_home</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Post a Property</span>
+          </a> -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Open menu"
+            class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-on-surface"
+          >
+            <span class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div
+        id="mobile-menu"
+        hidden
+        class="md:hidden border-t border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md"
+      >
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="property-search-results.html" class="py-gutter-xs font-label text-label-lg text-light-on-surface"
+            >Properties</a
+          >
+          <a href="about-us.html" class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant">About Us</a>
+          <a href="contact-us.html" class="py-gutter-xs font-label text-label-lg text-light-on-surface-variant">Contact Us</a>
+          <a
+            href="../post-property/PostProperty.html"
+            class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg"
+            >Post a Property</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section Slider & Property Search -->
+      <section
+        id="hero-slider"
+        class="relative bg-light-primary overflow-hidden min-h-[76vh] lg:min-h-[680px] flex items-end"
+        aria-label="Featured property highlights"
+      >
+        <!-- Background Slides -->
+        <div class="absolute inset-0">
+          <div
+            class="hero-slide is-active absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100"
+            data-index="0"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1662050196100-6f8afc83d585?auto=format&fit=crop&w=1600&q=85"
+              alt="Doha West Bay and Lusail waterfront skyline at golden hour"
+              class="w-full h-full object-cover object-center opacity-100"
+            />
+          </div>
+          <div
+            class="hero-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none"
+            data-index="1"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1741369948561-534ac20a8898?auto=format&fit=crop&w=1600&q=85"
+              alt="Marina view apartments at The Pearl Qatar"
+              class="w-full h-full object-cover object-center opacity-100"
+            />
+          </div>
+          <div
+            class="hero-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none"
+            data-index="2"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1600&q=85"
+              alt="Luxury 5 bedroom compound villa with private pool in Al Waab"
+              class="w-full h-full object-cover object-center opacity-100"
+            />
+          </div>
+          <div
+            class="hero-slide absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none"
+            data-index="3"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=85"
+              alt="Contemporary freehold townhouse in Fox Hills, Lusail"
+              class="w-full h-full object-cover object-center opacity-100"
+            />
+          </div>
+          <!-- Light directional scrims: keep upper & right photography vivid while grounding text -->
+          <div class="absolute inset-0 bg-gradient-to-r from-[#09162B]/60 via-[#09162B]/20 to-transparent"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-[#09162B]/70 via-[#09162B]/15 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-gutter-md lg:px-page-margin pt-28 pb-10 lg:pt-36 lg:pb-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-lg lg:mb-gutter-xl">
+            <div class="max-w-2xl">
+              <span
+                id="hero-slide-badge"
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#09162B]/45 border border-white/25 backdrop-blur-md shadow-sm font-label text-label-sm text-gold-soft mb-3.5 transition-opacity duration-300"
+              >
+                <span class="w-2 h-2 rounded-full bg-gold ring-2 ring-gold/30" aria-hidden="true"></span>
+                <span>West Bay &amp; Lusail Skyline</span>
+              </span>
+              <h1
+                id="hero-slide-title"
+                class="font-display text-display-lg-mobile lg:text-[52px] lg:leading-[1.1] lg:tracking-[-1px] font-bold text-white hero-text-shadow text-balance mb-3 transition-opacity duration-300"
+                data-design-text-token="display-lg"
+              >
+                Find Your Next Property
+              </h1>
+              <p
+                id="hero-slide-subtitle"
+                class="font-body text-body-lg lg:text-[18px] lg:leading-[27px] text-white/95 hero-text-shadow text-pretty transition-opacity duration-300"
+                data-design-text-token="body-lg"
+              >
+                Explore apartments, villas, offices and commercial properties across Qatar.
+              </p>
+            </div>
+
+            <!-- Slider Controls & Indicator Dots -->
+            <div class="flex items-center gap-3 shrink-0 self-start md:self-auto">
+              <span
+                id="hero-slide-counter"
+                class="hidden sm:inline-block font-mono text-mono-sm text-white/90 hero-text-shadow tabular-nums mr-1"
+                >01 / 04</span
+              >
+              <div
+                class="flex items-center gap-2 px-2.5 py-1.5 rounded-full bg-[#09162B]/35 border border-white/20 backdrop-blur-md"
+                role="tablist"
+                aria-label="Hero slide indicators"
+              >
+                <button
+                  type="button"
+                  class="hero-dot h-2 w-7 rounded-full bg-gold transition-all duration-300"
+                  data-slide="0"
+                  aria-label="Go to slide 1"
+                  aria-selected="true"
+                ></button>
+                <button
+                  type="button"
+                  class="hero-dot h-2 w-2 rounded-full bg-white/55 hover:bg-white/85 transition-all duration-300"
+                  data-slide="1"
+                  aria-label="Go to slide 2"
+                  aria-selected="false"
+                ></button>
+                <button
+                  type="button"
+                  class="hero-dot h-2 w-2 rounded-full bg-white/55 hover:bg-white/85 transition-all duration-300"
+                  data-slide="2"
+                  aria-label="Go to slide 3"
+                  aria-selected="false"
+                ></button>
+                <button
+                  type="button"
+                  class="hero-dot h-2 w-2 rounded-full bg-white/55 hover:bg-white/85 transition-all duration-300"
+                  data-slide="3"
+                  aria-label="Go to slide 4"
+                  aria-selected="false"
+                ></button>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button
+                  id="hero-prev"
+                  type="button"
+                  aria-label="Previous slide"
+                  class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#09162B]/40 hover:bg-[#09162B]/70 border border-white/30 text-white backdrop-blur-md transition-all duration-state-change"
+                >
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+                </button>
+                <button
+                  id="hero-next"
+                  type="button"
+                  aria-label="Next slide"
+                  class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#09162B]/40 hover:bg-[#09162B]/70 border border-white/30 text-white backdrop-blur-md transition-all duration-state-change"
+                >
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_right</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prominent Property Search Panel -->
+          <div class="bg-white/95 backdrop-blur-md rounded-lg border border-white/70 shadow-[0_20px_50px_-12px_rgba(9,22,43,0.35)] p-gutter-md lg:p-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-md mb-gutter-md">
+              <div
+                role="tablist"
+                aria-label="Listing type"
+                class="inline-flex p-1 rounded bg-light-surface-container border border-light-outline-variant gap-1"
+              >
+                <button
+                  id="hero-tab-rent"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  class="px-gutter-lg py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change"
+                >
+                  <span data-design-text-token="label-lg">Rent</span>
+                </button>
+                <button
+                  id="hero-tab-buy"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  class="px-gutter-lg py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change"
+                >
+                  <span data-design-text-token="label-lg">Buy</span>
+                </button>
+              </div>
+              <span class="hidden sm:inline-flex items-center gap-1.5 font-body text-body-md text-light-on-surface-variant">
+                <span class="w-2 h-2 rounded-full bg-gold" aria-hidden="true"></span>
+                <span class="tabular-nums">20,047 active listings in Qatar</span>
+              </span>
+            </div>
+
+            <form
+              action="property-search-results.html"
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-sm items-end"
+            >
+              <div class="lg:col-span-3">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md"
+                    >Location or Area</span
+                  >
+                  <div class="relative flex items-center">
+                    <span
+                      class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute left-3 pointer-events-none"
+                      aria-hidden="true"
+                      >location_on</span
+                    >
+                    <input
+                      type="text"
+                      placeholder="West Bay, The Pearl, Lusail..."
+                      class="w-full rounded border border-light-outline-variant bg-light-surface pl-9 pr-3 py-2.5 text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+                    />
+                  </div>
+                </label>
+              </div>
+
+              <div class="lg:col-span-2">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md"
+                    >Property Type</span
+                  >
+                  <select
+                    class="w-full rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+                  >
+                    <option value>All Types</option>
+                    <option>Apartments</option>
+                    <option>Villas</option>
+                    <option>Townhouses</option>
+                    <option>Compounds</option>
+                    <option>Offices</option>
+                    <option>Shops</option>
+                    <option>Commercial</option>
+                    <option>Land</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="lg:col-span-2">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md"
+                    >Min Price (QAR)</span
+                  >
+                  <select
+                    class="w-full rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+                  >
+                    <option value>No Min</option>
+                    <option>QAR 3,000</option>
+                    <option>QAR 5,000</option>
+                    <option>QAR 8,000</option>
+                    <option>QAR 12,000</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="lg:col-span-2">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md"
+                    >Max Price (QAR)</span
+                  >
+                  <select
+                    class="w-full rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+                  >
+                    <option value>No Max</option>
+                    <option>QAR 7,500</option>
+                    <option>QAR 10,000</option>
+                    <option>QAR 15,000</option>
+                    <option>QAR 25,000+</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="lg:col-span-1">
+                <label class="flex flex-col gap-1">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md"
+                    >Beds</span
+                  >
+                  <select
+                    class="w-full rounded border border-light-outline-variant bg-light-surface px-3 py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+                  >
+                    <option value>Any</option>
+                    <option>Studio</option>
+                    <option>1+</option>
+                    <option>2+</option>
+                    <option>3+</option>
+                    <option>4+</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="lg:col-span-2">
+                <button
+                  type="submit"
+                  data-component-id="button-with-icon"
+                  data-component-type="button"
+                  data-component-variant="with-icon"
+                  class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 min-h-10 rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change"
+                >
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Search</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Property Categories -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+        <div class="flex items-center justify-between gap-gutter-md mb-gutter-md">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">
+            Browse by Category
+          </h2>
+          <button
+            id="reset-category-btn"
+            type="button"
+            class="font-label text-label-md text-light-primary hover:underline"
+            data-design-text-token="label-md"
+          >
+            Show All
+          </button>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-gutter-sm" id="category-bar">
+          <button
+            type="button"
+            data-category="Apartments"
+            class="category-btn bg-light-surface rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs hover:border-gold transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">apartment</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Apartments</span>
+          </button>
+          <button
+            type="button"
+            data-category="Villas"
+            class="category-btn bg-light-surface rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs hover:border-gold transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">villa</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Villas</span>
+          </button>
+          <button
+            type="button"
+            data-category="Townhouses"
+            class="category-btn bg-light-surface rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs hover:border-gold transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">holiday_village</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Townhouses</span>
+          </button>
+          <button
+            type="button"
+            data-category="Compounds"
+            class="category-btn bg-light-surface rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs hover:border-gold transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">domain</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Compounds</span>
+          </button>
+          <button
+            type="button"
+            data-category="Offices"
+            class="category-btn bg-light-surface rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs hover:border-gold transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">corporate_fare</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Offices</span>
+          </button>
+          <button
+            type="button"
+            data-category="Shops"
+            class="category-btn bg-light-surface rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs hover:border-gold transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">storefront</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Shops</span>
+          </button>
+          <button
+            type="button"
+            data-category="Commercial Properties"
+            class="category-btn bg-light-surface rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs hover:border-gold transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">warehouse</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Commercial</span>
+          </button>
+          <button
+            type="button"
+            data-category="Land"
+            class="category-btn bg-light-surface rounded-md border border-light-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs hover:border-gold transition-colors duration-state-change"
+          >
+            <span class="material-symbols-outlined text-[24px] text-light-primary" aria-hidden="true">landscape</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Land</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Featured & Verified Properties -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin pb-section">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-lg">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Featured Properties in Qatar
+            </h2>
+            <p
+              id="active-filter-subtitle"
+              class="font-body text-body-md text-light-on-surface-variant"
+              data-design-text-token="body-md"
+            >
+              Handpicked verified residences and commercial spaces across Doha &amp; Lusail.
+            </p>
+          </div>
+          <a
+            href="property-search-results.html"
+            class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary hover:underline"
+            data-design-text-token="label-lg"
+          >
+            <span>View all properties</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div id="homepage-property-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Card 1 -->
+          <article
+            data-category="Apartments"
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="property-card cursor-pointer bg-light-surface rounded-md border border-light-outline-variant shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col h-full"
+          >
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <a href="property-details.html" class="block w-full h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80"
+                  alt="Modern 3 Bedroom Apartment in West Bay"
+                  class="w-full h-full object-cover"
+                />
+              </a>
+              <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                <span
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gold-soft text-gold-text font-label text-label-sm"
+                  data-design-text-token="label-sm"
+                >
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">star</span>Featured
+                </span>
+                <span
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-soft text-success font-label text-label-sm"
+                  data-design-text-token="label-sm"
+                >
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>Verified
+                </span>
+              </div>
+              <button
+                type="button"
+                aria-label="Save property"
+                class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/95 text-light-on-surface border border-light-outline-variant flex items-center justify-center hover:border-gold transition-colors"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+              <div
+                class="absolute bottom-3 right-3 px-2 py-1 rounded bg-light-primary/85 text-light-on-primary inline-flex items-center gap-1 font-label text-label-sm tabular-nums"
+              >
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">photo_camera</span>14
+              </div>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm"
+                  >QAR 8,500</span
+                >
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                <a href="property-details.html" class="hover:text-light-primary">Modern 3 Bedroom Apartment in West Bay</a>
+              </h3>
+              <p
+                class="font-body text-body-md text-light-on-surface-variant flex items-center gap-1"
+                data-design-text-token="body-md"
+              >
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span>West Bay, Doha</span>
+              </p>
+              <p class="font-label text-label-md text-light-on-surface tabular-nums pt-1" data-design-text-token="label-md">
+                3 Beds  |  3 Baths  |  185 sqm
+              </p>
+              <div
+                class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between text-label-sm text-light-on-surface-variant"
+              >
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Al Manara Real Estate</span>
+                <span class="font-body text-label-sm" data-design-text-token="label-sm">2 hours ago</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article
+            data-category="Apartments"
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="property-card cursor-pointer bg-light-surface rounded-md border border-light-outline-variant shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col h-full"
+          >
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <a href="property-details.html" class="block w-full h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+                  alt="Waterfront 2 Bedroom Residence at Porto Arabia"
+                  class="w-full h-full object-cover"
+                />
+              </a>
+              <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                <span
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-soft text-success font-label text-label-sm"
+                  data-design-text-token="label-sm"
+                >
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>Verified
+                </span>
+              </div>
+              <button
+                type="button"
+                aria-label="Save property"
+                class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/95 text-light-on-surface border border-light-outline-variant flex items-center justify-center hover:border-gold transition-colors"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+              <div
+                class="absolute bottom-3 right-3 px-2 py-1 rounded bg-light-primary/85 text-light-on-primary inline-flex items-center gap-1 font-label text-label-sm tabular-nums"
+              >
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">photo_camera</span>18
+              </div>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm"
+                  >QAR 11,500</span
+                >
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                <a href="property-details.html" class="hover:text-light-primary"
+                  >Marina View 2 Bedroom Apartment in Porto Arabia</a
+                >
+              </h3>
+              <p
+                class="font-body text-body-md text-light-on-surface-variant flex items-center gap-1"
+                data-design-text-token="body-md"
+              >
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span>The Pearl, Doha</span>
+              </p>
+              <p class="font-label text-label-md text-light-on-surface tabular-nums pt-1" data-design-text-token="label-md">
+                2 Beds  |  3 Baths  |  162 sqm
+              </p>
+              <div
+                class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between text-label-sm text-light-on-surface-variant"
+              >
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Pearl Harbour Properties</span>
+                <span class="font-body text-label-sm" data-design-text-token="label-sm">5 hours ago</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article
+            data-category="Villas"
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="property-card cursor-pointer bg-light-surface rounded-md border border-light-outline-variant shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col h-full"
+          >
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <a href="property-details.html" class="block w-full h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80"
+                  alt="5 Bedroom Compound Villa with Private Pool in Al Waab"
+                  class="w-full h-full object-cover"
+                />
+              </a>
+              <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                <span
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gold-soft text-gold-text font-label text-label-sm"
+                  data-design-text-token="label-sm"
+                >
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">star</span>Featured
+                </span>
+              </div>
+              <button
+                type="button"
+                aria-label="Save property"
+                class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/95 text-light-on-surface border border-light-outline-variant flex items-center justify-center hover:border-gold transition-colors"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+              <div
+                class="absolute bottom-3 right-3 px-2 py-1 rounded bg-light-primary/85 text-light-on-primary inline-flex items-center gap-1 font-label text-label-sm tabular-nums"
+              >
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">photo_camera</span>22
+              </div>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm"
+                  >QAR 16,000</span
+                >
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                <a href="property-details.html" class="hover:text-light-primary">5 Bedroom Compound Villa with Private Pool</a>
+              </h3>
+              <p
+                class="font-body text-body-md text-light-on-surface-variant flex items-center gap-1"
+                data-design-text-token="body-md"
+              >
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span>Al Waab, Doha</span>
+              </p>
+              <p class="font-label text-label-md text-light-on-surface tabular-nums pt-1" data-design-text-token="label-md">
+                5 Beds  |  6 Baths  |  420 sqm
+              </p>
+              <div
+                class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between text-label-sm text-light-on-surface-variant"
+              >
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Doha Prestige Realty</span>
+                <span class="font-body text-label-sm" data-design-text-token="label-sm">Yesterday</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article
+            data-category="Townhouses"
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="property-card cursor-pointer bg-light-surface rounded-md border border-light-outline-variant shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col h-full"
+          >
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <a href="property-details.html" class="block w-full h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+                  alt="Contemporary 4 Bedroom Townhouse in Lusail"
+                  class="w-full h-full object-cover"
+                />
+              </a>
+              <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                <span
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-soft text-success font-label text-label-sm"
+                  data-design-text-token="label-sm"
+                >
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>Verified
+                </span>
+              </div>
+              <button
+                type="button"
+                aria-label="Save property"
+                class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/95 text-light-on-surface border border-light-outline-variant flex items-center justify-center hover:border-gold transition-colors"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+              <div
+                class="absolute bottom-3 right-3 px-2 py-1 rounded bg-light-primary/85 text-light-on-primary inline-flex items-center gap-1 font-label text-label-sm tabular-nums"
+              >
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">photo_camera</span>16
+              </div>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm"
+                  >QAR 3,850,000</span
+                >
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"
+                  >For Sale</span
+                >
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                <a href="property-details.html" class="hover:text-light-primary">Contemporary 4 Bedroom Freehold Townhouse</a>
+              </h3>
+              <p
+                class="font-body text-body-md text-light-on-surface-variant flex items-center gap-1"
+                data-design-text-token="body-md"
+              >
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span>Fox Hills, Lusail</span>
+              </p>
+              <p class="font-label text-label-md text-light-on-surface tabular-nums pt-1" data-design-text-token="label-md">
+                4 Beds  |  5 Baths  |  310 sqm
+              </p>
+              <div
+                class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between text-label-sm text-light-on-surface-variant"
+              >
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Lusail Signature Homes</span>
+                <span class="font-body text-label-sm" data-design-text-token="label-sm">2 days ago</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article
+            data-category="Offices"
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="property-card cursor-pointer bg-light-surface rounded-md border border-light-outline-variant shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col h-full"
+          >
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <a href="property-details.html" class="block w-full h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80"
+                  alt="Grade-A Fitted Office in Msheireb Downtown"
+                  class="w-full h-full object-cover"
+                />
+              </a>
+              <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                <span
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-gold-soft text-gold-text font-label text-label-sm"
+                  data-design-text-token="label-sm"
+                >
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">star</span>Featured
+                </span>
+                <span
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-soft text-success font-label text-label-sm"
+                  data-design-text-token="label-sm"
+                >
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>Verified
+                </span>
+              </div>
+              <button
+                type="button"
+                aria-label="Save property"
+                class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/95 text-light-on-surface border border-light-outline-variant flex items-center justify-center hover:border-gold transition-colors"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+              <div
+                class="absolute bottom-3 right-3 px-2 py-1 rounded bg-light-primary/85 text-light-on-primary inline-flex items-center gap-1 font-label text-label-sm tabular-nums"
+              >
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">photo_camera</span>9
+              </div>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm"
+                  >QAR 24,000</span
+                >
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                <a href="property-details.html" class="hover:text-light-primary">Grade-A Fitted Office Suite in Msheireb</a>
+              </h3>
+              <p
+                class="font-body text-body-md text-light-on-surface-variant flex items-center gap-1"
+                data-design-text-token="body-md"
+              >
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span>Msheireb Downtown, Doha</span>
+              </p>
+              <p class="font-label text-label-md text-light-on-surface tabular-nums pt-1" data-design-text-token="label-md">
+                Fitted  |  2 Baths  |  240 sqm
+              </p>
+              <div
+                class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between text-label-sm text-light-on-surface-variant"
+              >
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Qatari Commercial Advisors</span>
+                <span class="font-body text-label-sm" data-design-text-token="label-sm">3 days ago</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article
+            data-category="Compounds"
+            data-component-id="card-elevated"
+            data-component-type="card"
+            data-component-variant="elevated"
+            class="property-card cursor-pointer bg-light-surface rounded-md border border-light-outline-variant shadow-sm hover:shadow-md transition-shadow duration-state-change overflow-hidden flex flex-col h-full"
+          >
+            <div class="relative aspect-[16/10] bg-light-surface-container overflow-hidden">
+              <a href="property-details.html" class="block w-full h-full">
+                <img
+                  src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80"
+                  alt="4 Bedroom Family Compound Residence in Ain Khaled"
+                  class="w-full h-full object-cover"
+                />
+              </a>
+              <div class="absolute top-3 left-3 flex items-center gap-1.5">
+                <span
+                  class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success-soft text-success font-label text-label-sm"
+                  data-design-text-token="label-sm"
+                >
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified</span>Verified
+                </span>
+              </div>
+              <button
+                type="button"
+                aria-label="Save property"
+                class="fav-btn absolute top-3 right-3 w-9 h-9 rounded-full bg-light-surface/95 text-light-on-surface border border-light-outline-variant flex items-center justify-center hover:border-gold transition-colors"
+              >
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+              <div
+                class="absolute bottom-3 right-3 px-2 py-1 rounded bg-light-primary/85 text-light-on-primary inline-flex items-center gap-1 font-label text-label-sm tabular-nums"
+              >
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">photo_camera</span>11
+              </div>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm flex-1">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm"
+                  >QAR 13,200</span
+                >
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">/ month</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">
+                <a href="property-details.html" class="hover:text-light-primary">4 Bedroom Family Compound Villa in Ain Khaled</a>
+              </h3>
+              <p
+                class="font-body text-body-md text-light-on-surface-variant flex items-center gap-1"
+                data-design-text-token="body-md"
+              >
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">location_on</span>
+                <span>Ain Khaled, Doha</span>
+              </p>
+              <p class="font-label text-label-md text-light-on-surface tabular-nums pt-1" data-design-text-token="label-md">
+                4 Beds  |  4 Baths  |  325 sqm
+              </p>
+              <div
+                class="mt-auto pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between text-label-sm text-light-on-surface-variant"
+              >
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Al Manara Real Estate</span>
+                <span class="font-body text-label-sm" data-design-text-token="label-sm">4 days ago</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Popular Locations in Qatar -->
+      <section class="bg-light-surface border-t border-light-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin">
+          <div class="mb-gutter-lg">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Explore Popular Locations
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Discover high-demand residential and commercial districts across Qatar.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-gutter-md">
+            <a
+              href="property-search-results.html"
+              class="group relative h-44 rounded-md border border-light-outline-variant overflow-hidden hover:border-gold hover:shadow-md transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1741369948561-534ac20a8898?auto=format&fit=crop&w=1600&q=80"
+                alt="The Pearl waterfront marina in Doha"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-light-primary/90 via-light-primary/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-gutter-md">
+                <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">The Pearl</h3>
+                <p class="font-body text-label-sm text-light-on-primary-container tabular-nums" data-design-text-token="label-sm">
+                  3,420 properties
+                </p>
+              </div>
+            </a>
+            <a
+              href="property-search-results.html"
+              class="group relative h-44 rounded-md border border-light-outline-variant overflow-hidden hover:border-gold hover:shadow-md transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1770308515495-0c30f917cc11?auto=format&fit=crop&w=1600&q=80"
+                alt="Lusail City modern skyline in Qatar"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-light-primary/90 via-light-primary/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-gutter-md">
+                <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Lusail City</h3>
+                <p class="font-body text-label-sm text-light-on-primary-container tabular-nums" data-design-text-token="label-sm">
+                  4,180 properties
+                </p>
+              </div>
+            </a>
+            <a
+              href="property-search-results.html"
+              class="group relative h-44 rounded-md border border-light-outline-variant overflow-hidden hover:border-gold hover:shadow-md transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1662050196100-6f8afc83d585?auto=format&fit=crop&w=1600&q=80"
+                alt="West Bay towers along Doha waterfront"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-light-primary/90 via-light-primary/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-gutter-md">
+                <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">West Bay</h3>
+                <p class="font-body text-label-sm text-light-on-primary-container tabular-nums" data-design-text-token="label-sm">
+                  1,950 properties
+                </p>
+              </div>
+            </a>
+            <a
+              href="property-search-results.html"
+              class="group relative h-44 rounded-md border border-light-outline-variant overflow-hidden hover:border-gold hover:shadow-md transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80"
+                alt="Family villas in Al Waab, Doha"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-light-primary/90 via-light-primary/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-gutter-md">
+                <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Al Waab</h3>
+                <p class="font-body text-label-sm text-light-on-primary-container tabular-nums" data-design-text-token="label-sm">
+                  1,240 properties
+                </p>
+              </div>
+            </a>
+            <a
+              href="property-search-results.html"
+              class="group relative h-44 rounded-md border border-light-outline-variant overflow-hidden hover:border-gold hover:shadow-md transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80"
+                alt="Modern apartments in Al Sadd, Doha"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-light-primary/90 via-light-primary/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-gutter-md">
+                <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Al Sadd</h3>
+                <p class="font-body text-label-sm text-light-on-primary-container tabular-nums" data-design-text-token="label-sm">
+                  2,110 properties
+                </p>
+              </div>
+            </a>
+            <a
+              href="property-search-results.html"
+              class="group relative h-44 rounded-md border border-light-outline-variant overflow-hidden hover:border-gold hover:shadow-md transition-all"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80"
+                alt="Msheireb Downtown modern commercial district"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-light-primary/90 via-light-primary/30 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-gutter-md">
+                <h3 class="font-title text-title-md text-light-on-primary" data-design-text-token="title-md">Msheireb</h3>
+                <p class="font-body text-label-sm text-light-on-primary-container tabular-nums" data-design-text-token="label-sm">
+                  680 properties
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Property Banner -->
+      <section class="relative w-full overflow-hidden bg-light-primary" aria-label="Featured property showcase">
+        <a href="property-details.html" class="group block relative w-full h-[420px] sm:h-[520px] lg:h-[620px]">
+          <img
+            src="assets/featured-banner.jpg"
+            alt="Luxury rooftop penthouse terrace with infinity pool overlooking the Doha skyline at twilight"
+            class="w-full h-full object-cover object-center transition-transform duration-[1200ms] ease-out group-hover:scale-[1.03]"
+            loading="lazy"
+          />
+          <!-- Soft bottom gradient only so the architecture and twilight sky stay fully visible -->
+          <div
+            class="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#09162B]/70 via-[#09162B]/20 to-transparent"
+          ></div>
+          <div class="absolute inset-x-0 bottom-0 z-10 max-w-7xl mx-auto px-gutter-md lg:px-page-margin pb-8 sm:pb-10 lg:pb-12 text-center">
+            <h2 class="font-display text-[28px] sm:text-[38px] lg:text-[46px] leading-tight font-medium tracking-[0.01em] text-white hero-text-shadow">
+              A Statement of Arrival
+            </h2>
+          </div>
+        </a>
+      </section>
+
+      <!-- Frequently Asked Questions -->
+      <section class="bg-light-background border-t border-light-outline-variant py-section">
+        <div class="max-w-4xl mx-auto px-gutter-md lg:px-page-margin">
+          <div class="text-center mb-gutter-xl">
+            <h2 class="font-headline text-headline-md text-light-on-surface mb-gutter-xs" data-design-text-token="headline-md">
+              Frequently Asked Questions
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Quick answers about renting, buying, and verifying properties across Qatar.
+            </p>
+          </div>
+
+          <div id="faq-accordion" class="flex flex-col gap-gutter-sm">
+            <!-- FAQ 1 -->
+            <div class="faq-item bg-light-surface rounded-md border border-gold overflow-hidden transition-colors">
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md text-left"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+              >
+                <span class="font-title text-title-md text-light-primary">How do I know a property listing on Diyar is verified?</span>
+                <span class="faq-icon material-symbols-outlined text-[22px] text-light-primary shrink-0 transition-transform duration-200 rotate-180" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="faq-panel-1" class="faq-panel px-gutter-lg pb-gutter-md">
+                <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Every listing marked with the green Verified badge has been reviewed by our team to confirm the agency’s Qatar real estate license, up-to-date photos, accurate pricing, and current unit availability.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 2 -->
+            <div class="faq-item bg-light-surface rounded-md border border-light-outline-variant overflow-hidden transition-colors">
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md text-left"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+              >
+                <span class="font-title text-title-md text-light-on-surface">Can expats buy freehold property in Qatar?</span>
+                <span class="faq-icon material-symbols-outlined text-[22px] text-light-on-surface-variant shrink-0 transition-transform duration-200" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="faq-panel-2" class="faq-panel px-gutter-lg pb-gutter-md" hidden>
+                <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Yes. Non-Qatari buyers can purchase freehold properties in designated investment areas such as The Pearl, Lusail City, West Bay Lagoon, and Al Khor Resort, with residency eligibility available on qualifying purchases.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 3 -->
+            <div class="faq-item bg-light-surface rounded-md border border-light-outline-variant overflow-hidden transition-colors">
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md text-left"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+              >
+                <span class="font-title text-title-md text-light-on-surface">Are Kahramaa and Qatar Cool utilities included in the rent?</span>
+                <span class="faq-icon material-symbols-outlined text-[22px] text-light-on-surface-variant shrink-0 transition-transform duration-200" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="faq-panel-3" class="faq-panel px-gutter-lg pb-gutter-md" hidden>
+                <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  It depends on the landlord and tower. Many apartments in West Bay and The Pearl include Kahramaa (electricity &amp; water) and Qatar Cool in the monthly lease, while standalone villas usually bill utilities separately. Details are shown on each listing page.
+                </p>
+              </div>
+            </div>
+
+            <!-- FAQ 4 -->
+            <div class="faq-item bg-light-surface rounded-md border border-light-outline-variant overflow-hidden transition-colors">
+              <button
+                type="button"
+                class="faq-trigger w-full flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md text-left"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+              >
+                <span class="font-title text-title-md text-light-on-surface">How can I schedule a viewing or contact an agent?</span>
+                <span class="faq-icon material-symbols-outlined text-[22px] text-light-on-surface-variant shrink-0 transition-transform duration-200" aria-hidden="true">expand_more</span>
+              </button>
+              <div id="faq-panel-4" class="faq-panel px-gutter-lg pb-gutter-md" hidden>
+                <p class="font-body text-body-md text-light-on-surface-variant leading-relaxed">
+                  Open any property details page to call the verified agent directly, message them on WhatsApp, or submit the quick inquiry form with your preferred viewing time.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Client Testimonials Slider -->
+      <section id="testimonials-slider" class="bg-light-surface border-t border-light-outline-variant py-section" aria-label="Client testimonials">
+        <div class="max-w-5xl mx-auto px-gutter-md lg:px-page-margin">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl">
+            <div>
+              <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-gold-text uppercase tracking-wider mb-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold" aria-hidden="true"></span>
+                <span>Client Stories</span>
+              </span>
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Trusted by Residents &amp; Investors
+              </h2>
+            </div>
+
+            <!-- Slider Prev / Next Controls -->
+            <div class="flex items-center gap-2 shrink-0">
+              <button
+                id="testi-prev"
+                type="button"
+                aria-label="Previous testimonial"
+                class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface text-light-primary hover:border-gold hover:bg-gold-soft/20 transition-colors"
+              >
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_left</span>
+              </button>
+              <button
+                id="testi-next"
+                type="button"
+                aria-label="Next testimonial"
+                class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-outline-variant bg-light-surface text-light-primary hover:border-gold hover:bg-gold-soft/20 transition-colors"
+              >
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">chevron_right</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="overflow-hidden rounded-lg border border-light-outline-variant bg-light-surface-container-low">
+            <div id="testi-track" class="flex transition-transform duration-500 ease-out">
+              <!-- Slide 1 -->
+              <article class="w-full shrink-0 p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-0.5 text-gold" aria-label="5 out of 5 stars">
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                  </div>
+                  <span class="material-symbols-outlined text-[36px] text-gold/40" aria-hidden="true">format_quote</span>
+                </div>
+                <blockquote class="font-body text-title-lg text-light-on-surface leading-relaxed max-w-3xl">
+                  “Finding a verified 3-bedroom apartment in West Bay used to take weeks. On Diyar, every photo and utility detail matched what we saw during the viewing, and we signed our lease in three days.”
+                </blockquote>
+                <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                  <img
+                    src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=200&q=80"
+                    alt="Omar Al-Kuwari"
+                    class="w-12 h-12 rounded-full object-cover border border-light-outline-variant"
+                  />
+                  <div>
+                    <div class="font-title text-title-md text-light-on-surface">Omar Al-Kuwari</div>
+                    <div class="font-body text-label-sm text-light-on-surface-variant">Senior Engineer &bull; Rented in West Bay</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 2 -->
+              <article class="w-full shrink-0 p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-0.5 text-gold" aria-label="5 out of 5 stars">
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                  </div>
+                  <span class="material-symbols-outlined text-[36px] text-gold/40" aria-hidden="true">format_quote</span>
+                </div>
+                <blockquote class="font-body text-title-lg text-light-on-surface leading-relaxed max-w-3xl">
+                  “We relocated to Doha and needed a family compound villa near international schools. The location filters and direct WhatsApp contact with verified agents saved our family so much time.”
+                </blockquote>
+                <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                  <img
+                    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+                    alt="Daniel Foster"
+                    class="w-12 h-12 rounded-full object-cover border border-light-outline-variant"
+                  />
+                  <div>
+                    <div class="font-title text-title-md text-light-on-surface">Daniel Foster</div>
+                    <div class="font-body text-label-sm text-light-on-surface-variant">Operations Director &bull; Moved to Al Waab</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Slide 3 -->
+              <article class="w-full shrink-0 p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <div class="flex items-center gap-0.5 text-gold" aria-label="5 out of 5 stars">
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                    <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1" aria-hidden="true">star</span>
+                  </div>
+                  <span class="material-symbols-outlined text-[36px] text-gold/40" aria-hidden="true">format_quote</span>
+                </div>
+                <blockquote class="font-body text-title-lg text-light-on-surface leading-relaxed max-w-3xl">
+                  “Comparing freehold townhouses in Fox Hills and waterfront apartments in The Pearl side by side made our investment decision straightforward. Transparent pricing and genuinely responsive brokers.”
+                </blockquote>
+                <div class="flex items-center gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+                  <img
+                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=200&q=80"
+                    alt="Karim Haddad"
+                    class="w-12 h-12 rounded-full object-cover border border-light-outline-variant"
+                  />
+                  <div>
+                    <div class="font-title text-title-md text-light-on-surface">Karim Haddad</div>
+                    <div class="font-body text-label-sm text-light-on-surface-variant">Property Investor &bull; Bought in Lusail City</div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Testimonial Dots -->
+          <div class="flex items-center justify-center gap-2 mt-gutter-md" role="tablist" aria-label="Testimonial slide indicators">
+            <button type="button" class="testi-dot h-2 w-7 rounded-full bg-gold transition-all duration-300" data-testi="0" aria-label="Show testimonial 1" aria-selected="true"></button>
+            <button type="button" class="testi-dot h-2 w-2 rounded-full bg-light-outline-variant hover:bg-gold/60 transition-all duration-300" data-testi="1" aria-label="Show testimonial 2" aria-selected="false"></button>
+            <button type="button" class="testi-dot h-2 w-2 rounded-full bg-light-outline-variant hover:bg-gold/60 transition-all duration-300" data-testi="2" aria-label="Show testimonial 3" aria-selected="false"></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t-2 border-gold/70">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-white/10">
+          <!-- Brand Column -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="inline-flex items-center gap-gutter-sm w-fit">
+              <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#1E3050"></rect>
+                <path d="M8 23V13.5L16 7.5L24 13.5V23H19V17H13V23H8Z" fill="#FFFFFF"></path>
+                <rect x="14" y="12" width="4" height="2.5" rx="0.5" fill="#C59B38"></rect>
+              </svg>
+              <span class="font-headline text-title-lg text-light-on-primary tracking-tight">Diyar Properties</span>
+              <span class="px-2 py-0.5 rounded-full bg-gold text-light-primary font-label text-label-sm">Qatar</span>
+            </a>
+            <p class="font-body text-body-md text-light-on-primary-container leading-relaxed max-w-sm">
+              Qatar’s trusted residential and commercial real estate marketplace connecting buyers, tenants, and verified agencies
+              across Doha and Lusail.
+            </p>
+            <div class="inline-flex items-center gap-1.5 text-gold-soft font-label text-label-sm">
+              <span class="material-symbols-outlined text-[16px] text-gold" aria-hidden="true">verified</span>
+              <span>Licensed &amp; Verified Agency Network</span>
+            </div>
+          </div>
+
+          <!-- Explore Column -->
+          <div class="lg:col-span-2">
+            <h3 class="font-label text-label-lg text-light-on-primary mb-gutter-md">Explore</h3>
+            <ul class="flex flex-col gap-2.5 font-body text-body-md text-light-on-primary-container">
+              <li><a href="index.html" class="hover:text-gold transition-colors">Home</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Browse Properties</a></li>
+              <li><a href="property-details.html" class="hover:text-gold transition-colors">Featured Listing</a></li>
+              <!-- <li><a href="../post-property/PostProperty.html" class="hover:text-gold transition-colors">Post a Property</a></li> -->
+              <li><a href="#agents" class="hover:text-gold transition-colors">Verified Agencies</a></li>
+            </ul>
+          </div>
+
+          <!-- Popular Areas Column -->
+          <div class="lg:col-span-3">
+            <h3 class="font-label text-label-lg text-light-on-primary mb-gutter-md">Popular Areas</h3>
+            <ul class="grid grid-cols-2 gap-x-gutter-md gap-y-2.5 font-body text-body-md text-light-on-primary-container">
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">The Pearl</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Lusail City</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">West Bay</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Al Waab</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Al Sadd</a></li>
+              <li><a href="property-search-results.html" class="hover:text-gold transition-colors">Msheireb</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Column -->
+          <div id="contact" class="lg:col-span-3">
+            <h3 class="font-label text-label-lg text-light-on-primary mb-gutter-md">Contact Us</h3>
+            <ul class="flex flex-col gap-3 font-body text-body-md text-light-on-primary-container">
+              <li class="flex items-start gap-2">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0 mt-0.5" aria-hidden="true"
+                  >location_on</span
+                >
+                <span>West Bay Tower District, Doha, Qatar</span>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0" aria-hidden="true">call</span>
+                <a href="tel:+97444001234" class="hover:text-gold transition-colors tabular-nums">+974 4400 1234</a>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0" aria-hidden="true">mail</span>
+                <a href="mailto:hello@diyarproperties.qa" class="hover:text-gold transition-colors">hello@diyarproperties.qa</a>
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[18px] text-gold shrink-0" aria-hidden="true">schedule</span>
+                <span>Sun – Thu: 9:00 AM – 6:00 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div
+          class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-label-sm text-light-on-primary-container"
+        >
+          <p>&copy; 2026 Diyar Properties Qatar. All rights reserved.</p>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="#privacy" class="hover:text-gold transition-colors">Privacy Policy</a>
+            <span class="text-white/25" aria-hidden="true">|</span>
+            <a href="#terms" class="hover:text-gold transition-colors">Terms of Service</a>
+            <span class="text-white/25" aria-hidden="true">|</span>
+            <a href="#support" class="hover:text-gold transition-colors">Support</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var menuBtn = document.getElementById("mobile-menu-btn");
+        var mobileMenu = document.getElementById("mobile-menu");
+        if (menuBtn && mobileMenu) {
+          menuBtn.addEventListener("click", function () {
+            mobileMenu.hidden = !mobileMenu.hidden;
+          });
+        }
+
+        var tabRent = document.getElementById("hero-tab-rent");
+        var tabBuy = document.getElementById("hero-tab-buy");
+        function setHeroTab(active, inactive) {
+          active.setAttribute("aria-selected", "true");
+          active.className =
+            "px-gutter-lg py-gutter-xs rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change";
+          inactive.setAttribute("aria-selected", "false");
+          inactive.className =
+            "px-gutter-lg py-gutter-xs rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change";
+        }
+        if (tabRent && tabBuy) {
+          tabRent.addEventListener("click", function () {
+            setHeroTab(tabRent, tabBuy);
+          });
+          tabBuy.addEventListener("click", function () {
+            setHeroTab(tabBuy, tabRent);
+          });
+        }
+
+        var catBtns = document.querySelectorAll(".category-btn");
+        var cards = document.querySelectorAll(".property-card");
+        var subtitle = document.getElementById("active-filter-subtitle");
+        var resetBtn = document.getElementById("reset-category-btn");
+
+        function filterCategory(cat) {
+          catBtns.forEach(function (btn) {
+            var isMatch = btn.getAttribute("data-category") === cat;
+            btn.classList.toggle("border-gold", isMatch);
+            btn.classList.toggle("bg-gold-soft/20", isMatch);
+          });
+          var shown = 0;
+          cards.forEach(function (card) {
+            var show = !cat || card.getAttribute("data-category") === cat;
+            card.hidden = !show;
+            if (show) shown++;
+          });
+          if (subtitle) {
+            subtitle.textContent = cat
+              ? "Showing " + shown + " featured " + cat.toLowerCase() + " in Qatar."
+              : "Handpicked verified residences and commercial spaces across Doha & Lusail.";
+          }
+        }
+
+        catBtns.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            filterCategory(btn.getAttribute("data-category"));
+          });
+        });
+        if (resetBtn) {
+          resetBtn.addEventListener("click", function () {
+            filterCategory(null);
+          });
+        }
+
+        var favCountEl = document.getElementById("nav-fav-count");
+        var favCount = 2;
+        document.querySelectorAll(".fav-btn").forEach(function (btn) {
+          btn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            var icon = btn.querySelector(".material-symbols-outlined");
+            var isSaved = btn.getAttribute("data-saved") === "true";
+            btn.setAttribute("data-saved", isSaved ? "false" : "true");
+            if (icon) {
+              icon.style.fontVariationSettings = isSaved ? "'FILL' 0" : "'FILL' 1";
+            }
+            btn.classList.toggle("text-light-error", !isSaved);
+            favCount += isSaved ? -1 : 1;
+            if (favCountEl) favCountEl.textContent = String(favCount);
+          });
+        });
+
+        cards.forEach(function (card) {
+          card.addEventListener("click", function (e) {
+            if (e.target.closest(".fav-btn, a, button")) return;
+            window.location.href = "property-details.html";
+          });
+        });
+
+        // Hero Banner Slider
+        var heroSection = document.getElementById("hero-slider");
+        var heroSlides = document.querySelectorAll(".hero-slide");
+        var heroDots = document.querySelectorAll(".hero-dot");
+        var heroBadge = document.getElementById("hero-slide-badge");
+        var heroTitle = document.getElementById("hero-slide-title");
+        var heroSubtitle = document.getElementById("hero-slide-subtitle");
+        var heroCounter = document.getElementById("hero-slide-counter");
+        var heroPrev = document.getElementById("hero-prev");
+        var heroNext = document.getElementById("hero-next");
+
+        var slideContent = [
+          {
+            badge: "West Bay & Lusail Skyline",
+            title: "Find Your Next Property",
+            subtitle: "Explore apartments, villas, offices and commercial properties across Qatar.",
+          },
+          {
+            badge: "The Pearl • Porto Arabia",
+            title: "Waterfront Marina Living",
+            subtitle: "Discover luxury sea-view apartments and penthouses along Doha’s iconic marina.",
+          },
+          {
+            badge: "Al Waab & Ain Khaled",
+            title: "Spacious Family Villas",
+            subtitle: "Move into gated compound villas with private pools, gardens and family amenities.",
+          },
+          {
+            badge: "Fox Hills • Lusail City",
+            title: "Invest in Modern Lusail",
+            subtitle: "Browse contemporary freehold townhouses and Grade-A commercial spaces.",
+          },
+        ];
+
+        if (heroSlides.length > 0) {
+          var currentSlide = 0;
+          var slideTimer = null;
+          var textFadeTimer = null;
+
+          function showSlide(index) {
+            currentSlide = (index + heroSlides.length) % heroSlides.length;
+            heroSlides.forEach(function (slide, i) {
+              var active = i === currentSlide;
+              slide.classList.toggle("opacity-100", active);
+              slide.classList.toggle("opacity-0", !active);
+              slide.classList.toggle("pointer-events-none", !active);
+              slide.classList.toggle("is-active", active);
+            });
+            heroDots.forEach(function (dot, i) {
+              var active = i === currentSlide;
+              dot.setAttribute("aria-selected", active ? "true" : "false");
+              dot.className = active
+                ? "hero-dot h-2 w-7 rounded-full bg-gold transition-all duration-300"
+                : "hero-dot h-2 w-2 rounded-full bg-white/55 hover:bg-white/85 transition-all duration-300";
+            });
+            if (heroCounter) {
+              var num = String(currentSlide + 1).padStart(2, "0");
+              var total = String(heroSlides.length).padStart(2, "0");
+              heroCounter.textContent = num + " / " + total;
+            }
+            var info = slideContent[currentSlide];
+            if (info && heroBadge && heroTitle && heroSubtitle) {
+              if (textFadeTimer) clearTimeout(textFadeTimer);
+              heroBadge.classList.add("opacity-0");
+              heroTitle.classList.add("opacity-0");
+              heroSubtitle.classList.add("opacity-0");
+              textFadeTimer = setTimeout(function () {
+                var badgeText = heroBadge.querySelector("span:last-child");
+                if (badgeText) badgeText.textContent = info.badge;
+                heroTitle.textContent = info.title;
+                heroSubtitle.textContent = info.subtitle;
+                heroBadge.classList.remove("opacity-0");
+                heroTitle.classList.remove("opacity-0");
+                heroSubtitle.classList.remove("opacity-0");
+                textFadeTimer = null;
+              }, 160);
+            }
+          }
+
+          function startSlider() {
+            stopSlider();
+            slideTimer = setInterval(function () {
+              showSlide(currentSlide + 1);
+            }, 5000);
+          }
+
+          function stopSlider() {
+            if (slideTimer) {
+              clearInterval(slideTimer);
+              slideTimer = null;
+            }
+          }
+
+          if (heroPrev) {
+            heroPrev.addEventListener("click", function () {
+              showSlide(currentSlide - 1);
+              startSlider();
+            });
+          }
+          if (heroNext) {
+            heroNext.addEventListener("click", function () {
+              showSlide(currentSlide + 1);
+              startSlider();
+            });
+          }
+          heroDots.forEach(function (dot) {
+            dot.addEventListener("click", function () {
+              showSlide(Number(dot.getAttribute("data-slide")));
+              startSlider();
+            });
+          });
+          if (heroSection) {
+            heroSection.addEventListener("mouseenter", stopSlider);
+            heroSection.addEventListener("mouseleave", startSlider);
+          }
+
+          startSlider();
+        }
+
+        // FAQ Accordion
+        var faqItems = document.querySelectorAll(".faq-item");
+        faqItems.forEach(function (item) {
+          var trigger = item.querySelector(".faq-trigger");
+          var panel = item.querySelector(".faq-panel");
+          var icon = item.querySelector(".faq-icon");
+          var title = trigger ? trigger.querySelector("span:first-child") : null;
+          if (!trigger || !panel) return;
+
+          trigger.addEventListener("click", function () {
+            var isOpen = trigger.getAttribute("aria-expanded") === "true";
+
+            faqItems.forEach(function (other) {
+              var otherTrigger = other.querySelector(".faq-trigger");
+              var otherPanel = other.querySelector(".faq-panel");
+              var otherIcon = other.querySelector(".faq-icon");
+              var otherTitle = otherTrigger ? otherTrigger.querySelector("span:first-child") : null;
+              if (otherTrigger) otherTrigger.setAttribute("aria-expanded", "false");
+              if (otherPanel) otherPanel.hidden = true;
+              if (otherIcon) {
+                otherIcon.classList.remove("rotate-180", "text-light-primary");
+                otherIcon.classList.add("text-light-on-surface-variant");
+              }
+              if (otherTitle) {
+                otherTitle.classList.remove("text-light-primary");
+                otherTitle.classList.add("text-light-on-surface");
+              }
+              other.classList.remove("border-gold");
+              other.classList.add("border-light-outline-variant");
+            });
+
+            if (!isOpen) {
+              trigger.setAttribute("aria-expanded", "true");
+              panel.hidden = false;
+              if (icon) {
+                icon.classList.add("rotate-180", "text-light-primary");
+                icon.classList.remove("text-light-on-surface-variant");
+              }
+              if (title) {
+                title.classList.add("text-light-primary");
+                title.classList.remove("text-light-on-surface");
+              }
+              item.classList.add("border-gold");
+              item.classList.remove("border-light-outline-variant");
+            }
+          });
+        });
+
+        // Testimonials Slider
+        var testiSection = document.getElementById("testimonials-slider");
+        var testiTrack = document.getElementById("testi-track");
+        var testiDots = document.querySelectorAll(".testi-dot");
+        var testiPrev = document.getElementById("testi-prev");
+        var testiNext = document.getElementById("testi-next");
+
+        if (testiTrack && testiDots.length > 0) {
+          var testiIndex = 0;
+          var testiTotal = testiDots.length;
+          var testiTimer = null;
+
+          function showTestimonial(i) {
+            testiIndex = (i + testiTotal) % testiTotal;
+            testiTrack.style.transform = "translateX(-" + testiIndex * 100 + "%)";
+            testiDots.forEach(function (dot, idx) {
+              var active = idx === testiIndex;
+              dot.setAttribute("aria-selected", active ? "true" : "false");
+              dot.className = active
+                ? "testi-dot h-2 w-7 rounded-full bg-gold transition-all duration-300"
+                : "testi-dot h-2 w-2 rounded-full bg-light-outline-variant hover:bg-gold/60 transition-all duration-300";
+            });
+          }
+
+          function startTesti() {
+            stopTesti();
+            testiTimer = setInterval(function () {
+              showTestimonial(testiIndex + 1);
+            }, 5500);
+          }
+
+          function stopTesti() {
+            if (testiTimer) {
+              clearInterval(testiTimer);
+              testiTimer = null;
+            }
+          }
+
+          if (testiPrev) {
+            testiPrev.addEventListener("click", function () {
+              showTestimonial(testiIndex - 1);
+              startTesti();
+            });
+          }
+          if (testiNext) {
+            testiNext.addEventListener("click", function () {
+              showTestimonial(testiIndex + 1);
+              startTesti();
+            });
+          }
+          testiDots.forEach(function (dot) {
+            dot.addEventListener("click", function () {
+              showTestimonial(Number(dot.getAttribute("data-testi")));
+              startTesti();
+            });
+          });
+          if (testiSection) {
+            testiSection.addEventListener("mouseenter", stopTesti);
+            testiSection.addEventListener("mouseleave", startTesti);
+          }
+
+          startTesti();
+        }
+      })();
+    </script>
+  </body>
+</html>
